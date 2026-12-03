@@ -19,7 +19,7 @@ const Header = () => {
             <div className="mx-auto py-6 px-4 sm:px-6 lg:px-8 flex items-start justify-between">
                 <div>
                     <h2 className="font-semibold text-xl leading-tight text-gray-900">
-                        Buen día, <span className="text-primary">{firstName}</span>
+                        Buenos días, <span className="text-primary">{firstName}</span>
                     </h2>
                     <p className="text-sm text-gray-400 mt-0.5">{dateStr}</p>
                 </div>

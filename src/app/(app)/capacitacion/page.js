@@ -9,7 +9,7 @@ const Posts = () => {
     return (
         <>
             <Header
-                title="Capacitación"
+                title="Centro de Formación"
                 description="Administrar los cursos de capacitación"
             />
             <CursosGrid />

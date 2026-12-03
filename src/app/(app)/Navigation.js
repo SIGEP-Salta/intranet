@@ -3,6 +3,7 @@
 import Dropdown from '@/components/Dropdown'
 import DropdownLink, { DropdownButton } from '@/components/DropdownLink'
 import { useAuth } from '@/hooks/auth'
+import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
@@ -10,7 +11,9 @@ import { useState } from 'react'
 const NAV_LINKS = [
     { href: '/dashboard', label: 'Inicio' },
     { href: '/novedades', label: 'Novedades' },
-    { href: '/capacitacion', label: 'Capacitación' },
+    { href: '/capacitacion', label: 'Centro de Formación' },
+    { href: '/normativa', label: 'Normativa' },
+    { href: '/organigrama', label: 'Organigrama' },
 ]
 
 function getInitials(name) {
@@ -34,11 +37,18 @@ const Navigation = ({ user }) => {
                     {/* Logo */}
                     <Link href="/dashboard" className="flex items-center gap-3 flex-shrink-0">
                         <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
-                            <span className="text-white font-bold text-sm tracking-wide">SG</span>
+                            <Image
+                                src="/assets/logo2.jpeg"
+                                alt="SIGEP"
+                                width={40}
+                                height={40}
+                                className="w-full h-full object-cover rounded-lg"
+                                priority
+                            />
                         </div>
                         <div className="leading-tight">
                             <div className="font-bold text-gray-900 text-base leading-none">SIGEP</div>
-                            <div className="text-xs text-gray-500 mt-0.5">Sindicatura General — Salta</div>
+                            <div className="text-xs text-gray-500 mt-0.5">Sindicatura General de la Provincia de Salta</div>
                         </div>
                     </Link>
 
