@@ -20,6 +20,9 @@ export default function Apps() {
 
     useEffect(() => {
         if (!user?.id) return
+        console.log('aca llegamos');
+        /*
+        if (!user?.id) return
 
         let cancelled = false
 
@@ -46,6 +49,7 @@ export default function Apps() {
         return () => {
             cancelled = true
         }
+            */
     }, [user?.id])
 
     if (loading) return (
