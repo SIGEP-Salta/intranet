@@ -112,7 +112,7 @@ export default function New({ item, index, type }: NewProps) {
               className="absolute inset-0 h-full w-full object-cover"
             />
             <Badge className="absolute left-3 top-3 z-10 rounded-full">
-              {item.post_type}
+              Capacitación
             </Badge>
           </div>
           <CardContent className="p-4">
@@ -130,7 +130,9 @@ export default function New({ item, index, type }: NewProps) {
               className="h-full w-full object-cover"
             />
             <Badge className="absolute left-3 top-3 z-10 rounded-full">
-              {item.post_type}
+              { item.post_type == 'capacitacion' && 'Capacitacion'}
+              { item.post_type == 'institucional' && 'Institucional'}
+              { item.post_type == 'rrhh' && 'RRHH'}
             </Badge>
           </div>
           <CardContent className="p-4">
