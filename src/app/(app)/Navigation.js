@@ -98,7 +98,7 @@ const Navigation = ({ user }) => {
                                     {initials}
                                 </button>
                             }>
-                            <DropdownLink href="/profile">Perfil</DropdownLink>
+                            {/* <DropdownLink href="/profile">Perfil</DropdownLink> */ }
                             <DropdownButton onClick={logout}>
                                 Cerrar sesión
                             </DropdownButton>
@@ -164,11 +164,13 @@ const Navigation = ({ user }) => {
                             </div>
                         </div>
                         <div className="mt-3 px-4 space-y-1">
+                            {/*
                             <Link
                                 href="/profile"
                                 className="block px-3 py-2 text-sm text-gray-600 hover:bg-gray-100 rounded-md">
                                 Perfil
                             </Link>
+                            */}
                             <button
                                 onClick={logout}
                                 className="w-full text-left px-3 py-2 text-sm text-gray-600 hover:bg-gray-100 rounded-md">
