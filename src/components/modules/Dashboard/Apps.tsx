@@ -60,7 +60,16 @@ export default function Apps() {
                 Accesos rápidos · Por rol
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-10 gap-4">
-                
+                {apps.map((app, i) => (
+                    <App
+                        key={app.id}
+                        url={app.url}
+                        name={app.name}
+                        description={app.description}
+                        icon=""
+                        colorIndex={i}
+                    />
+                ))}
             </div>
         </section>
     )
