@@ -20,33 +20,21 @@ export default function Apps() {
 
     useEffect(() => {
         if (!user?.id) return
-        let cancelled = false
 
         const fetchApps = async () => {
             try {
                 const { data } = await axios.get(
                     `/api/v1/users/${user.id}?include_apps=1`
                 )
-
-                if (!cancelled) {
-                    setApps(data.data?.apps ?? [])
-                    setLoading(false)
-                }
+                setApps(data.data?.apps ?? [])
             } catch (error) {
                 console.error('Error obteniendo aplicaciones:', error)
             } finally {
-                if (!cancelled) {
-                    setLoading(false)
-                }
+                setLoading(false)
             }
         }
 
         fetchApps()
-
-        return () => {
-            cancelled = true
-        }
-
     }, [user?.id])
 
     if (loading) return (
