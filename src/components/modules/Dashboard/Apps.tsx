@@ -24,9 +24,9 @@ export default function Apps() {
         const fetchApps = async () => {
             try {
                 const { data } = await axios.get(
-                    `/api/v1/users/${user.id}?include_apps=1`
+                    `/api/v1/users/${user?.id}?include_apps=1`
                 )
-                console.log("aca llega ");
+                console.log("aca llega ", user?.id);
                 console.log(data)
                 setApps(data.data?.apps ?? [])
             } catch (error) {
@@ -36,7 +36,7 @@ export default function Apps() {
             }
         }
 
-        //fetchApps()
+        fetchApps()
     }, [user?.id])
 
     if (loading) return (
