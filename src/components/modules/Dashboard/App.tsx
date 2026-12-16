@@ -53,7 +53,7 @@ export interface AppProps {
     url: string
     name: string
     description: string
-    icon?: string
+    icon?: string | null
     colorIndex?: number
 }
 
