@@ -20,10 +20,6 @@ export default function Apps() {
 
     useEffect(() => {
         if (!user?.id) return
-        console.log('aca llegamos');
-        /*
-        if (!user?.id) return
-
         let cancelled = false
 
         const fetchApps = async () => {
@@ -34,6 +30,7 @@ export default function Apps() {
 
                 if (!cancelled) {
                     setApps(data.data?.apps ?? [])
+                    setLoading(false)
                 }
             } catch (error) {
                 console.error('Error obteniendo aplicaciones:', error)
@@ -49,7 +46,7 @@ export default function Apps() {
         return () => {
             cancelled = true
         }
-            */
+
     }, [user?.id])
 
     if (loading) return (
