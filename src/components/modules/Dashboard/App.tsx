@@ -88,7 +88,11 @@ export default function App({ url, name, description, icon, colorIndex = 0 }: Ap
                 <Star className="size-3.5 text-amber-400 fill-amber-300" />
             </div>
             */}
-            
+            <Link
+                href={url}
+                target="_blank"
+                className="flex flex-col items-start gap-2.5 px-4 pt-5 pb-4"
+            >
                 <div className={`flex h-11 w-11 items-center justify-center rounded-xl ${colors.bg}`}>
                     <AppIcon icon={icon} name={name} colorClass={colors.icon} />
                 </div>
@@ -96,6 +100,7 @@ export default function App({ url, name, description, icon, colorIndex = 0 }: Ap
                     <p className="text-md font-semibold text-gray-800 leading-tight line-clamp-2">{name}</p>
                     <p className="text-sm text-gray-400 leading-tight line-clamp-1">{description}</p>
                 </div>
+            </Link>
         </Card>
     )
 }
