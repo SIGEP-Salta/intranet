@@ -12,6 +12,7 @@
   "dependencies": {
     "@headlessui/react": "^1.4.2",
     "@react-pdf/renderer": "^4.9.2",
+    "ag-grid-react": "^37.0.0",
     "axios": "^0.21.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",

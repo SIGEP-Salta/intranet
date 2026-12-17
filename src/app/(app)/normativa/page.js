@@ -1,5 +1,5 @@
-import CursosGrid from "@/components/modules/capacitacion/CursosGrid"
 import Header from "@/components/common/Header"
+import DocumentsTable from "@/components/modules/normativa/DocumentsTable"
 
 export const metadata = {
     title: 'Control',
@@ -11,6 +11,7 @@ const Posts = () => {
             <Header
                 title="Normativa"
             />
+            <DocumentsTable/>
         </>
     )
 }
